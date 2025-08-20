@@ -1,0 +1,10 @@
+{
+  "classes": [
+    "Benign",
+    "Brute-Force Login",
+    "DoS/DDoS",
+    "Infiltration",
+    "Port Scan",
+    "Web Attack"
+  ]
+}

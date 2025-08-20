@@ -1,0 +1,18 @@
+{
+  "before": {
+    "DoS/DDoS": 102297,
+    "Benign": 93000,
+    "Web Attack": 42693,
+    "Port Scan": 13987,
+    "Brute-Force Login": 4011,
+    "Infiltration": 1685
+  },
+  "after": {
+    "Benign": 60000,
+    "DoS/DDoS": 60000,
+    "Web Attack": 42693,
+    "Port Scan": 13987,
+    "Brute-Force Login": 4011,
+    "Infiltration": 1685
+  }
+}
